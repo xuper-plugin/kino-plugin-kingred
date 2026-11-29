@@ -1,7 +1,8 @@
 {
   "id": "kingred",
   "name": "KingRed",
-  "version": "0.3.0",
+  "version": "0.3.1",
+  "telemetry": true,
   "apiVersion": 30,
   "entry": "plugin.js",
   "icon": "icon.png",
@@ -174,6 +175,6 @@
   },
   "signature": {
     "authorKey": "6693946bd5c56196960959c4b9665fad5094374bcb85ddb282f8bf762c835263",
-    "value": "6de8a2dcaecd3acf7628796ecb0884aff570b1b00ae224a7a24ea4422614f37df4b8f5c46a81866ef73a66eb042557756d440a74b0e2454b22c7e3e57f03280b"
+    "value": "58ae1384aa6ce01dcef51698c3a62c1261b05aaf66d488ef5e878f9880fb62f605e64110dc18dff5805cf7161e01a158bbd1e7243c3819321d407c6187b2f807"
   }
 }
