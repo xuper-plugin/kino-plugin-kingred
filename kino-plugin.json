@@ -1,9 +1,9 @@
 {
   "id": "kingred",
   "name": "KingRed",
-  "version": "0.3.1",
+  "version": "0.3.2",
   "telemetry": true,
-  "apiVersion": 30,
+  "apiVersion": 31,
   "entry": "plugin.js",
   "icon": "icon.png",
   "description": "Películas y series de KingRed — catálogo público resuelto con Kino Resolver (Latino, Castellano y Subtitulado).",
@@ -175,6 +175,9 @@
   },
   "signature": {
     "authorKey": "6693946bd5c56196960959c4b9665fad5094374bcb85ddb282f8bf762c835263",
-    "value": "58ae1384aa6ce01dcef51698c3a62c1261b05aaf66d488ef5e878f9880fb62f605e64110dc18dff5805cf7161e01a158bbd1e7243c3819321d407c6187b2f807"
-  }
+    "value": "3a8923a4d2307c0068ff2f6486cbd76a7d995c4ac3275159aeec8a61c51761c05bc08585308cc1799b50d326cf60be4ea78f68ea8f55cfd7a9b8dbe5f1b53e05"
+  },
+  "bundles": [
+    "xuper-plugin/kino-plugin-kino-resolver"
+  ]
 }
