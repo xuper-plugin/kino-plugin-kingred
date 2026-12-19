@@ -1,7 +1,7 @@
 {
   "id": "kingred",
   "name": "KingRed",
-  "version": "0.3.2",
+  "version": "0.4.0",
   "telemetry": true,
   "apiVersion": 31,
   "entry": "plugin.js",
@@ -12,6 +12,7 @@
   "homepage": "https://github.com/xuper-plugin/kino-plugin-kingred",
   "hosts": [
     "st.kinghydra.site",
+    "raw.githubusercontent.com",
     "identitytoolkit.googleapis.com",
     "firebasestorage.googleapis.com",
     "image.tmdb.org",
@@ -175,7 +176,7 @@
   },
   "signature": {
     "authorKey": "6693946bd5c56196960959c4b9665fad5094374bcb85ddb282f8bf762c835263",
-    "value": "3a8923a4d2307c0068ff2f6486cbd76a7d995c4ac3275159aeec8a61c51761c05bc08585308cc1799b50d326cf60be4ea78f68ea8f55cfd7a9b8dbe5f1b53e05"
+    "value": "4f642e2b4ca4300e841ae1f2b3d7970a70e1b7639b0f7d78d632816ef3ad179810b9f0661142966bc47ab90a3318eaec3e44d1312ed94e37a6c42c6e55abf207"
   },
   "bundles": [
     "xuper-plugin/kino-plugin-kino-resolver"

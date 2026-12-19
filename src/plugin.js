@@ -364,7 +364,7 @@ export async function action(key) {
 // missing), so the kit shows its own resolver install gate (`needsResolver: true`) until it is installed, then the browse
 // screen built from TABS / loadTab (src/tabs.js). `hasSettings: true`: the manifest declares the settings form (Task 4).
 let std = null;
-const standard = () => (std ??= makeStandardScreen({
+const standard = () => (std ??= makeStandardScreen({ pluginId: "kingred",
   kino, name: "KingRed", logo: LOGO, logoAspect: LOGO_ASPECT, needsResolver: true, hasSettings: true,
   tabs: TABS, loadTab,
 }));
